@@ -1,0 +1,6 @@
+{
+  "name": "Data Analyst Assistant",
+  "description": "A professional AI-powered data analyst assistant to upload datasets, preview data, generate automatic stats, extract AI insights, ask questions, generate SQL, and export business reports to PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
